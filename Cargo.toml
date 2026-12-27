@@ -17,7 +17,7 @@ categories = ["multimedia", "network-programming"]
 # `oxideav-core` is pulled in solely so we can implement the
 # `PacketSource` trait the workspace's `SourceRegistry` consumes —
 # a tiny dependency-light foundation crate, no third-party transitives.
-oxideav-core = "0.1"
+oxideav-core = "0.3"
 
 [[bench]]
 name = "throughput"
